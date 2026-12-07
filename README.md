@@ -12,6 +12,6 @@ Fita métrica em realidade aumentada feita no Unity. A câmera detecta superfíc
 
 1. Autorize o acesso à câmera e aponte a mira para uma superfície plana até ela indicar que detectou a superfície.
 2. Mire no início do trecho e toque na tela. Depois mire no fim e toque novamente.
-3. Confira a linha e a distância em centímetros. Toque em **Limpar** para fazer outra medição.
+3. Confira a linha e a distância em centímetros. Para fazer outra medição, toque no botão no canto superior direito.
 
 Para conferir a precisão no aparelho, meça um trecho de comprimento conhecido e compare a leitura com uma régua ou fita métrica.
