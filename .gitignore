@@ -15,6 +15,7 @@
 *.slnx
 *.user
 *.apk
+!/AR_Measure_Validacao.apk
 *.aab
 *.unitypackage
 *.keystore

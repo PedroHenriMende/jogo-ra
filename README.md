@@ -1,5 +1,7 @@
 # AR Measure
 
+**[Baixar o APK para Android](https://github.com/PedroHenriMende/jogo-ra/releases/download/v1.0.0/AR_Measure_Validacao.apk)** (v1.0.0)
+
 Fita métrica em realidade aumentada feita no Unity. A câmera detecta superfícies, e o aplicativo mede em centímetros a distância entre dois pontos marcados com a mira central.
 
 ## Abrir e compilar
